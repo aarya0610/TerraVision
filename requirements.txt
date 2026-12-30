@@ -1,6 +1,13 @@
 streamlit
-opencv-python
+opencv-python-headless
 numpy
 pandas
 matplotlib
 pillow
+rasterio
+folium
+streamlit-folium
+pystac-client
+planetary-computer
+reportlab
+requests
